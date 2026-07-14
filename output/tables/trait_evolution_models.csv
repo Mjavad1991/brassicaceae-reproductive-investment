@@ -1,0 +1,13 @@
+"tree","trait","model","AIC","AIC_weight"
+"main","Pollen number","BM",568.662567236217,3.97092246253115e-06
+"main","Pollen number","EB",570.662810966488,1.4606427241809e-06
+"main","Pollen number","OU",543.789553835505,0.999994568434813
+"main","Ovule number","BM",406.774534899914,0.179058525415832
+"main","Ovule number","EB",408.774650136315,0.0658681549530719
+"main","Ovule number","OU",403.896330606722,0.755073319631096
+"constrained","Pollen number","BM",557.90566661056,5.0495174203998e-05
+"constrained","Pollen number","EB",559.905897623198,1.85739909307888e-05
+"constrained","Pollen number","OU",538.118539180529,0.999930930834865
+"constrained","Ovule number","BM",409.13358914714,0.188270529632533
+"constrained","Ovule number","EB",411.133707967485,0.0692567425530146
+"constrained","Ovule number","OU",406.389376699341,0.742472727814452

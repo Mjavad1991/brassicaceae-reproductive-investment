@@ -1,0 +1,329 @@
+#NEXUS
+[R-package APE, Mon Dec 16 14:19:52 2024]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 158;
+	TAXLABELS
+		Aethionema_grandiflorum
+		Aethionema_saxatile
+		Alliaria_petiolata
+		Alyssoides_utriculata
+		Alyssopsis_mollis
+		Alyssum_alyssoides
+		Alyssum_montanum
+		Anastatica_hierochuntica
+		Arabidopsis_arenosa
+		Arabidopsis_croatica
+		Arabidopsis_lyrata
+		Arabidopsis_thaliana
+		Arabis_alpina
+		Arabis_purpurea
+		Arabis_verna
+		Athysanus_pusillus
+		Aubrieta_deltoidea
+		Aubrieta_ekimii
+		Aubrieta_parviflora
+		Barbarea_orthoceras
+		Boechera_crandallii
+		Boechera_divaricarpa
+		Boechera_holboellii
+		Boechera_stricta
+		Brassica_aucheri
+		Brassica_barrelieri
+		Brassica_deflexa
+		Brassica_desnottesii
+		Brassica_elongata
+		Brassica_fruticulosa
+		Brassica_gravinae
+		Brassica_juncea
+		Brassica_maurorum
+		Brassica_montana
+		Brassica_oleracea
+		Brassica_oxyrrhina
+		Brassica_repanda
+		Brassica_rupestris
+		Brassica_tournefortii
+		Calepina_irregularis
+		Camelina_sativa
+		Capsella_bursapastoris
+		Capsella_grandiflora
+		Cardamine_bellidifolia
+		Cardamine_breweri
+		Cardamine_bulbosa
+		Cardamine_californica
+		Cardamine_digitata
+		Cardamine_flexuosa
+		Cardamine_nuttallii
+		Cardamine_pratensis
+		Carrichtera_annua
+		Chorispora_purpurascens
+		Chorispora_tenella
+		Clypeola_aspera
+		Clypeola_jonthlaspi
+		Coincya_longirostra
+		Conringia_orientalis
+		Crambe_kralikii
+		Degenia_velebitica
+		Descurainia_sophia
+		Diplotaxis_assurgens
+		Diplotaxis_berthautii
+		Diplotaxis_catholica
+		Diplotaxis_erucoides
+		Diplotaxis_harra
+		Diplotaxis_muralis
+		Diplotaxis_siifolia
+		Diplotaxis_tenuifolia
+		Diplotaxis_tenuisiliqua
+		Diplotaxis_viminea
+		Diplotaxis_virgata
+		Diptychocarpus_strictus
+		Draba_dedeana
+		Draba_fladnizensis
+		Draba_incana
+		Draba_sachalinensis
+		Draba_verna
+		Enarthrocarpus_arcuatus
+		Eruca_vesicaria
+		Erucastrum_abyssinicum
+		Erucastrum_canariense
+		Erucastrum_gallicum
+		Erucastrum_littoreum
+		Erucastrum_nasturtiifolium
+		Erucastrum_virgatum
+		Erysimum_bicolor
+		Erysimum_cheiranthoides
+		Erysimum_cheiri
+		Fibigia_clypeata
+		Hirschfeldia_incana
+		Hormathophylla_spinosa
+		Hurkaea_josiae
+		Iberis_amara
+		Iberis_odorata
+		Iberis_sempervirens
+		Ionopsidium_acaule
+		Ionopsidium_prolongoi
+		Isatis_tinctoria
+		Lepidium_appelianum
+		Lepidium_aucheri
+		Lepidium_dictyotum
+		Lepidium_didymum
+		Lepidium_draba
+		Lepidium_latifolium
+		Lepidium_nitidum
+		Lepidium_perfoliatum
+		Lepidium_pinnatifidum
+		Lepidium_sativum
+		Lepidium_spinescens
+		Lobularia_libyca
+		Lobularia_maritima
+		Lunaria_annua
+		Matthiola_incana
+		Matthiola_longipetala
+		Microthlaspi_perfoliatum
+		Moricandia_moricandioides
+		Myagrum_perfoliatum
+		Nasturtium_officinale
+		Neotorularia_torulosa
+		Neslia_paniculata
+		Noccaea_caerulescens
+		Noccaea_goesingensis
+		Notoceras_bicorne
+		Sisymbrium_aegyptiacum
+		Pachycladon_stellatum
+		Raphanus_raphanistrum
+		Raphanus_sativus
+		Rapistrum_rugosum
+		Ricotia_lunaria
+		Rorippa_palustris
+		Savignya_parviflora
+		Schimpera_arabica
+		Schouwia_purpurea
+		Sinapis_alba
+		Sinapis_arvensis
+		Sinapis_pubescens
+		Sisymbrium_altissimum
+		Sisymbrium_irio
+		Sisymbrium_officinale
+		Sisymbrium_orientale
+		Sisymbrium_septulatum
+		Streptanthus_cooperi
+		Streptanthus_glandulosus
+		Streptanthus_tortuosus
+		Strigosella_africana
+		Thlaspi_arvense
+		Thysanocarpus_curvipes
+		Thysanocarpus_laciniatus
+		Thysanocarpus_radians
+		Tropidocarpum_gracile
+		Turritis_glabra
+		Turritis_laxa
+		Vella_bourgaeana
+		Vella_lucentina
+		Zahora_aitatta
+		Zilla_spinosa
+		Zuloagocardamum_jujuyensis
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	Aethionema_grandiflorum,
+		2	Aethionema_saxatile,
+		3	Alliaria_petiolata,
+		4	Alyssoides_utriculata,
+		5	Alyssopsis_mollis,
+		6	Alyssum_alyssoides,
+		7	Alyssum_montanum,
+		8	Anastatica_hierochuntica,
+		9	Arabidopsis_arenosa,
+		10	Arabidopsis_croatica,
+		11	Arabidopsis_lyrata,
+		12	Arabidopsis_thaliana,
+		13	Arabis_alpina,
+		14	Arabis_purpurea,
+		15	Arabis_verna,
+		16	Athysanus_pusillus,
+		17	Aubrieta_deltoidea,
+		18	Aubrieta_ekimii,
+		19	Aubrieta_parviflora,
+		20	Barbarea_orthoceras,
+		21	Boechera_crandallii,
+		22	Boechera_divaricarpa,
+		23	Boechera_holboellii,
+		24	Boechera_stricta,
+		25	Brassica_aucheri,
+		26	Brassica_barrelieri,
+		27	Brassica_deflexa,
+		28	Brassica_desnottesii,
+		29	Brassica_elongata,
+		30	Brassica_fruticulosa,
+		31	Brassica_gravinae,
+		32	Brassica_juncea,
+		33	Brassica_maurorum,
+		34	Brassica_montana,
+		35	Brassica_oleracea,
+		36	Brassica_oxyrrhina,
+		37	Brassica_repanda,
+		38	Brassica_rupestris,
+		39	Brassica_tournefortii,
+		40	Calepina_irregularis,
+		41	Camelina_sativa,
+		42	Capsella_bursapastoris,
+		43	Capsella_grandiflora,
+		44	Cardamine_bellidifolia,
+		45	Cardamine_breweri,
+		46	Cardamine_bulbosa,
+		47	Cardamine_californica,
+		48	Cardamine_digitata,
+		49	Cardamine_flexuosa,
+		50	Cardamine_nuttallii,
+		51	Cardamine_pratensis,
+		52	Carrichtera_annua,
+		53	Chorispora_purpurascens,
+		54	Chorispora_tenella,
+		55	Clypeola_aspera,
+		56	Clypeola_jonthlaspi,
+		57	Coincya_longirostra,
+		58	Conringia_orientalis,
+		59	Crambe_kralikii,
+		60	Degenia_velebitica,
+		61	Descurainia_sophia,
+		62	Diplotaxis_assurgens,
+		63	Diplotaxis_berthautii,
+		64	Diplotaxis_catholica,
+		65	Diplotaxis_erucoides,
+		66	Diplotaxis_harra,
+		67	Diplotaxis_muralis,
+		68	Diplotaxis_siifolia,
+		69	Diplotaxis_tenuifolia,
+		70	Diplotaxis_tenuisiliqua,
+		71	Diplotaxis_viminea,
+		72	Diplotaxis_virgata,
+		73	Diptychocarpus_strictus,
+		74	Draba_dedeana,
+		75	Draba_fladnizensis,
+		76	Draba_incana,
+		77	Draba_sachalinensis,
+		78	Draba_verna,
+		79	Enarthrocarpus_arcuatus,
+		80	Eruca_vesicaria,
+		81	Erucastrum_abyssinicum,
+		82	Erucastrum_canariense,
+		83	Erucastrum_gallicum,
+		84	Erucastrum_littoreum,
+		85	Erucastrum_nasturtiifolium,
+		86	Erucastrum_virgatum,
+		87	Erysimum_bicolor,
+		88	Erysimum_cheiranthoides,
+		89	Erysimum_cheiri,
+		90	Fibigia_clypeata,
+		91	Hirschfeldia_incana,
+		92	Hormathophylla_spinosa,
+		93	Hurkaea_josiae,
+		94	Iberis_amara,
+		95	Iberis_odorata,
+		96	Iberis_sempervirens,
+		97	Ionopsidium_acaule,
+		98	Ionopsidium_prolongoi,
+		99	Isatis_tinctoria,
+		100	Lepidium_appelianum,
+		101	Lepidium_aucheri,
+		102	Lepidium_dictyotum,
+		103	Lepidium_didymum,
+		104	Lepidium_draba,
+		105	Lepidium_latifolium,
+		106	Lepidium_nitidum,
+		107	Lepidium_perfoliatum,
+		108	Lepidium_pinnatifidum,
+		109	Lepidium_sativum,
+		110	Lepidium_spinescens,
+		111	Lobularia_libyca,
+		112	Lobularia_maritima,
+		113	Lunaria_annua,
+		114	Matthiola_incana,
+		115	Matthiola_longipetala,
+		116	Microthlaspi_perfoliatum,
+		117	Moricandia_moricandioides,
+		118	Myagrum_perfoliatum,
+		119	Nasturtium_officinale,
+		120	Neotorularia_torulosa,
+		121	Neslia_paniculata,
+		122	Noccaea_caerulescens,
+		123	Noccaea_goesingensis,
+		124	Notoceras_bicorne,
+		125	Sisymbrium_aegyptiacum,
+		126	Pachycladon_stellatum,
+		127	Raphanus_raphanistrum,
+		128	Raphanus_sativus,
+		129	Rapistrum_rugosum,
+		130	Ricotia_lunaria,
+		131	Rorippa_palustris,
+		132	Savignya_parviflora,
+		133	Schimpera_arabica,
+		134	Schouwia_purpurea,
+		135	Sinapis_alba,
+		136	Sinapis_arvensis,
+		137	Sinapis_pubescens,
+		138	Sisymbrium_altissimum,
+		139	Sisymbrium_irio,
+		140	Sisymbrium_officinale,
+		141	Sisymbrium_orientale,
+		142	Sisymbrium_septulatum,
+		143	Streptanthus_cooperi,
+		144	Streptanthus_glandulosus,
+		145	Streptanthus_tortuosus,
+		146	Strigosella_africana,
+		147	Thlaspi_arvense,
+		148	Thysanocarpus_curvipes,
+		149	Thysanocarpus_laciniatus,
+		150	Thysanocarpus_radians,
+		151	Tropidocarpum_gracile,
+		152	Turritis_glabra,
+		153	Turritis_laxa,
+		154	Vella_bourgaeana,
+		155	Vella_lucentina,
+		156	Zahora_aitatta,
+		157	Zilla_spinosa,
+		158	Zuloagocardamum_jujuyensis
+	;
+	TREE * UNTITLED = [&R] ((((((((16:6.081276881,((74:4.476382572,((75:1.533965173,77:1.533965174):0.1173882406,76:1.651352414):2.825029157):1.477943886,78:5.954326458):0.1269514228):2.6392758,(15:1.94317496,(18:1.065778393,(17:1.044645317,19:1.044645317):0.02113507551):0.8773945672):6.777378721):0.6956808745,(13:0.7548442455,14:0.7548442455):8.661390309):6.990876356,((((((94:2.004462127,95:2.004462128):1.705443093,96:3.709904221):10.6808994,40:14.39080462):0.3835974564,((3:8.093641999,147:8.093642998):5.446080546,((((((158:3.705141586,145:3.705141587):0.1407402738,(143:3.777738516,144:3.777738516):0.06814334525):1.127332771,93:4.973214632):3.225902776,((148:0.7469050695,149:0.7469050695):3.434911662,150:4.181816731):4.017299676):3.38407371,((((((((((25:3.038136276,27:3.038136276):1.110209821,(65:2.408970846,83:2.408970846):1.73937525):0.4015894198,(81:2.725608897,85:2.725609898):1.824325618):1.355052258,((((26:2.7460342,36:2.7460342):1.141403051,128:3.887437252):0.7333950048,156:4.620832256):1.230540644,(((34:0.2219075367,35:0.2219075367):1.727671815,38:1.949578351):1.592265241,32:3.541843592):2.309528308):0.05361587355):1.11480641,((((30:1.527206596,84:1.527206596):2.930137207,(((33:1.597707688,91:1.597707688):0.6773182281,82:2.275025916):1.463542757,39:3.738568673):0.7187761305):0.4493787278,137:4.906723531):1.06217581,127:5.968898341):1.050896842):0.118683155,(129:6.168118179,136:6.168117179):0.9703611597):0.6900568071,((((57:4.917258381,135:4.917258381):2.197715823,(((62:3.288397551,(70:1.783899184,(72:1.514114132,86:1.514114132):0.2697850521):1.504498368):0.2295524587,(63:2.915500556,68:2.915500556):0.6024494541):1.39134526,64:4.90929527):2.205678935):0.4838189668,79:7.598794171):0.02381045315,59:7.622603624):0.2059315209):0.9661649153,((((((28:1.038038988,37:1.038038988):4.036318585,31:5.074357573):0.6127159143,(69:4.767770334,80:4.767769333):0.9193041537):0.2108097854,((29:4.179710645,(67:0.6639239086,71:0.6639239086):3.515786736):0.5614057337,66:4.741116379):1.156766894):0.513593164,117:6.411476437):2.330200499,132:8.741676936):0.05302312478):0.5902491418,(134:7.769543746,157:7.769543746):1.615406456):1.608560452,(52:5.944618925,(154:2.057441455,155:2.057441455):3.88717747):5.048890729):0.5896824632):0.6966975981,(((99:3.769414862,133:3.769414861):0.671862141,118:4.441278003):4.779338182,((125:5.772131272,(139:4.309188592,(140:2.459724555,141:2.459724555):1.849464037):1.462941679):1.701105588,(138:2.642728327,142:2.642728327):4.830508532):1.747379326):3.059273531):1.259833829):1.234678528):0.6503365545,((((8:7.506647776,124:7.506647776):0.7116474541,(111:2.690141624,112:2.690141624):5.528153606):5.187833854,(58:8.500711485,((123:2.317159987,122:2.317158988):5.394455662,116:7.711612649):0.7890978355):4.905417599):1.792011051,(98:6.074136626,97:6.074136626):9.124003509):0.2265984921):0.7411746238,(113:12.28888135,130:12.28888135):3.877031901):0.2411966612):1.286345842,(((((90:4.913017789,60:4.913016789):0.2522346839,4:5.165251473):4.03586071,92:9.201112183):3.754010212,(55:7.801454276,56:7.801454276):5.153668119):1.422278468,(6:2.86957157,7:2.86957057):11.50783029):3.31605389):1.143593581,(((146:6.621268828,120:6.621268827):7.656862692,(114:5.248512169,115:5.248512169):9.029619349):1.066204124,(54:6.929605476,(53:4.225928184,73:4.225928184):2.703677292):8.414730166):3.492713692):0.7338849421,(((((5:8.516863354,((((9:1.242054399,(10:1.024836631,11:1.024836631):0.2172177686):2.334394033,12:3.576448432):2.598717691,((41:3.538750662,121:3.538750662):1.133626693,(42:0.9042085456,43:0.9042085456):3.768167809):1.502789769):1.131736589,(152:2.31554134,153:2.31554134):4.991361372):1.209960642):0.1217206665,(87:2.192869308,(89:2.181466939,88:2.181466939):0.01140236837):6.445714714):2.034036535,(((21:0.4735023148,23:0.4735023148):1.434677849,(22:0.8140935477,24:0.8140935477):1.094086617):8.398537992,126:10.30671816):0.3659044001):5.591939686,((20:5.391267677,131:5.391267678):2.117874001,(((((49:3.940833736,47:3.940834737):0.4615535177,(51:4.066026638,(45:2.605162456,(50:2.559473675,48:2.559473674):0.04568878188):1.460863181):0.3363616163):0.01587895863,46:4.418267212):2.095508054,44:6.513774265):0.2896914918,119:6.803465758):0.7056759205):8.755418564):0.06677081941,((((105:3.789994325,((108:3.456963468,103:3.456963468):0.1276975342,(109:0.4619164176,110:0.4619164176):3.122745584):0.2053333222):0.287955332,(102:0.9732951168,106:0.9732951168):3.104653539):3.418446747,(((100:1.896257997,101:1.896256997):0.1564722807,104:2.052730278):2.174083044,107:4.226812322):3.269583081):8.167097629,(61:10.34731226,151:10.34731227):5.316180766):0.6678380302):3.239602215):4.327257315,(2:5.028953903,1:5.028952903):18.86923769):0;
+END;
