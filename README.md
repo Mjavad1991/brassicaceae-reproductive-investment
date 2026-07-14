@@ -1,5 +1,7 @@
 # Brassicaceae Reproductive Investment — Research Compendium
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21353084.svg)](https://doi.org/10.5281/zenodo.21353084)
+
 This repository contains the R code and data used in:
 
 > Haghighatnia M, Svitok M, Koch MA, Schmickl R, Lafon Placette C. **Divergent evolutionary trajectories of male and female investment in the Brassicaceae.** *Annals of Botany*, 2025, mcaf176. https://doi.org/10.1093/aob/mcaf176
@@ -84,6 +86,10 @@ Column descriptions for each file are given in the supplementary material of the
 If you use this code or data, please cite the original paper:
 
 Haghighatnia M, Svitok M, Koch MA, Schmickl R, Lafon Placette C. Divergent evolutionary trajectories of male and female investment in the Brassicaceae. *Annals of Botany*, 2025, mcaf176. https://doi.org/10.1093/aob/mcaf176
+
+The compendium itself is archived on Zenodo and can be cited as:
+
+Haghighatnia M. brassicaceae-reproductive-investment: Research compendium for Haghighatnia et al. 2025. Zenodo, 2025. https://doi.org/10.5281/zenodo.21353084
 
 ## Authors
 
